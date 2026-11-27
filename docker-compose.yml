@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: catraca
+      POSTGRES_USER: catraca
+      POSTGRES_PASSWORD: catraca
+    volumes:
+      - catraca-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U catraca']
+      interval: 2s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: postgresql://catraca:catraca@db:5432/catraca
+      JWT_SECRET: ${JWT_SECRET:-catraca-dev-secret-troque-em-producao-0000000000000000}
+      PARTNER_API_KEY: ${PARTNER_API_KEY:-catraca-partner-key-dev}
+      SEED_PASSWORD: ${SEED_PASSWORD:-catraca123}
+      WEB_ORIGIN: ${WEB_ORIGIN:-http://localhost:3000}
+      PORT: '8080'
+    ports:
+      - '${API_PORT:-8000}:8080'
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports:
+      - '${WEB_PORT:-3000}:3000'
+    depends_on:
+      - api
+
+volumes:
+  catraca-db-data:
