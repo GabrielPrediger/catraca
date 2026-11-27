@@ -1,8 +1,15 @@
 import { Module } from '@nestjs/common';
+import { EventEmitterModule } from '@nestjs/event-emitter';
 import { DatabaseModule } from './db/database.module';
 import { AuthModule } from './auth/auth.module';
+import { EventsModule } from './events/events.module';
 
 @Module({
-  imports: [DatabaseModule, AuthModule],
+  imports: [
+    EventEmitterModule.forRoot(),
+    DatabaseModule,
+    AuthModule,
+    EventsModule,
+  ],
 })
 export class AppModule {}
