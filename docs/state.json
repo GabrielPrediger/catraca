@@ -1,0 +1,59 @@
+{
+  "projeto": "Catraca",
+  "atualizadoEm": "2026-11-27",
+  "metodologia": "Spec-Driven Development — ver docs/PRD.md",
+  "waves": [
+    { "numero": 1, "features": ["F01"], "paralela": false, "status": "implementada e avaliada" },
+    { "numero": 2, "features": ["F02"], "paralela": false, "status": "implementada e avaliada" },
+    { "numero": 3, "features": ["F03"], "paralela": false, "status": "implementada e avaliada" },
+    { "numero": 4, "features": ["F07"], "paralela": false, "status": "implementada e avaliada" },
+    {
+      "numero": 5,
+      "features": ["F04", "F05", "F06"],
+      "paralela": true,
+      "status": "implementada e avaliada; integração via 3 PRs no GitHub",
+      "nota": "cada feature em branch própria (worktree), arquivos praticamente disjuntos — ver 'Arquivos tocados' em cada spec.md"
+    }
+  ],
+  "features": {
+    "F01-auth": {
+      "nome": "Contas e Autenticação",
+      "status": "aprovada",
+      "relatorio": "features/F01-auth/relatorios/avaliacao-01.md"
+    },
+    "F02-eventos": {
+      "nome": "Eventos e Gestão",
+      "status": "aprovada",
+      "relatorio": "features/F02-eventos/relatorios/avaliacao-01.md"
+    },
+    "F03-compra-e-vagas": {
+      "nome": "Compra e Vagas (motor)",
+      "status": "aprovada com ressalvas (documentadas, nenhuma bloqueante)",
+      "relatorio": "features/F03-compra-e-vagas/relatorios/avaliacao-01.md"
+    },
+    "F04-vitrine": {
+      "nome": "Vitrine e Meus Ingressos",
+      "status": "aprovada (achado de robustez no frontend corrigido durante a avaliação)",
+      "relatorio": "features/F04-vitrine/relatorios/avaliacao-01.md"
+    },
+    "F05-api-parceiros": {
+      "nome": "API de Parceiros",
+      "status": "aprovada (filtro de exceções endurecido durante a avaliação)",
+      "relatorio": "features/F05-api-parceiros/relatorios/avaliacao-01.md"
+    },
+    "F06-checkin-painel": {
+      "nome": "Check-in e Painel",
+      "status": "aprovada (condição de corrida no check-in encontrada e corrigida durante a avaliação — ver relatório)",
+      "relatorio": "features/F06-checkin-painel/relatorios/avaliacao-01.md"
+    },
+    "F07-cancelamento": {
+      "nome": "Cancelamento de Evento",
+      "status": "aprovada",
+      "relatorio": "features/F07-cancelamento/relatorios/avaliacao-01.md"
+    }
+  },
+  "harness": {
+    "testesAutomatizados": "31/31 passando (backend/test/*.e2e-spec.ts, via scripts/gates.sh)",
+    "observacao": "validado neste ambiente de desenvolvimento contra Postgres nativo (não Docker) por um bloqueio de rede ao Docker Hub — ver docs/decisoes/validacao-sem-docker.md. docker compose não foi build-verificado aqui; deve funcionar normalmente na máquina do avaliador."
+  }
+}
