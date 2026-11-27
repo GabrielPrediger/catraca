@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
 import { api, formatarCentavos } from '@/lib/api';
+import { PainelECheckin } from '@/components/PainelECheckin';
 
 type Evento = {
   id: string;
@@ -75,7 +76,11 @@ export default function GestaoEventoPage() {
       )}
       {mensagem && <p className="mt-3 text-sm text-black/60">{mensagem}</p>}
 
-      {/* F06 — painel e check-in entram abaixo, importados como componente (ver spec de F06). */}
+      {/* Painel e check-in (F06) só fazem sentido depois que o evento já pôde vender: um rascunho
+          nunca teve ingresso algum. Depois de cancelado continua aparecendo — o painel final
+          (estornados etc.) e o check-in (que, pela R10, só vai responder "Evento cancelado") ainda
+          são informação útil para o organizador. */}
+      {evento.status !== 'DRAFT' && <PainelECheckin eventId={evento.id} />}
     </div>
   );
 }
