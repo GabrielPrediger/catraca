@@ -3,6 +3,8 @@ import { EventEmitterModule } from '@nestjs/event-emitter';
 import { DatabaseModule } from './db/database.module';
 import { AuthModule } from './auth/auth.module';
 import { EventsModule } from './events/events.module';
+import { GatewayModule } from './gateway/gateway.module';
+import { PurchaseModule } from './purchase/purchase.module';
 
 @Module({
   imports: [
@@ -10,6 +12,8 @@ import { EventsModule } from './events/events.module';
     DatabaseModule,
     AuthModule,
     EventsModule,
+    GatewayModule,
+    PurchaseModule,
   ],
 })
 export class AppModule {}
