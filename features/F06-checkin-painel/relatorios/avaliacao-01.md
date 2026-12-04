@@ -2,6 +2,10 @@
 
 ## Veredito: **APROVADA COM RESSALVAS**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `f8c0b7d` (feat(F06): check-in e painel — branch `feature/f06-checkin-painel`, mergeada em `6a257c6`/PR #3)
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 Avaliador independente — não implementou esta feature. Ressalvas = itens que não bloqueiam a
 entrega mas merecem correção de curto prazo (ambos de baixo risco; nenhum dos dois quebra um
 critério de aceite). Achado principal (condição de corrida no check-in) foi **encontrado e

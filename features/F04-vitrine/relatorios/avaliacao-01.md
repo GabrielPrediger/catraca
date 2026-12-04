@@ -2,6 +2,10 @@
 
 ## Veredito: **APROVADA COM RESSALVAS**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `5efcf45` (feat(F04): vitrine e meus ingressos — branch `feature/f04-vitrine`, mergeada em `a7c14f4`/PR #1)
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 Avaliador independente (não implementou a feature). Metodologia: leitura do enunciado original
 (`docs/enunciado-original.md`), da spec e do contrato de F04, leitura de todo o código tocado
 (`backend/src/events/vitrine.controller.ts`, `backend/src/purchase/{me-purchases.controller.ts,

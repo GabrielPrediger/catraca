@@ -2,6 +2,10 @@
 
 ## Veredito: **APROVADA**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `d6d198f` (feat(F05): API de parceiros — branch `feature/f05-api-parceiros`, mergeada em `249ac97`/PR #2)
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 Avaliador independente (não implementou a feature). Metodologia: leitura do enunciado original
 (seção "API de parceiros (contrato fixo)"), da spec e do contrato de F05, leitura de todo o código
 em `backend/src/partner/**` e dos serviços que ele consome (`EventsService.findSellable`/

@@ -2,6 +2,10 @@
 
 ## Veredito: **APROVADA COM RESSALVAS**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `713e893` (feat(F03): compra e vagas (motor))
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 A garantia crítica da feature (R07 — vagas nunca passam da lotação sob concorrência) se sustenta:
 foi verificada por leitura de código, pela suíte automatizada e por um teste de carga adicional
 construído por este avaliador fora da suíte, com concorrência real em nível de HTTP. Não achei

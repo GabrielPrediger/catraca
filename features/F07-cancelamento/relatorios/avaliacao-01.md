@@ -2,6 +2,10 @@
 
 ## Veredito: **APROVADA**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `fca8c00` (feat(F07): cancelamento de evento)
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 A alegação mais importante da spec — que "resposta tardia do gateway não reabre o status" funciona
 **sem nenhum código específico de cancelamento**, só reaproveitando a checagem de
 `aplicarRespostaDoGateway` (F03) — é verdadeira, e não é só uma afirmação não verificada: confirmei

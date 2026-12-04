@@ -2,6 +2,10 @@
 
 **Veredito: APROVADA**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `ea004f2` (feat(F02): eventos e gestão)
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 Avaliador independente (não participou da implementação desta feature). Escopo revisado:
 `backend/src/events/{dto.ts,events.controller.ts,events.module.ts,events.service.ts}` (ignorado
 `vitrine.controller.ts`, que pertence a F04 conforme instrução). Metodologia: leitura do enunciado

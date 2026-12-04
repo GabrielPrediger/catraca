@@ -2,6 +2,10 @@
 
 **Veredito: APROVADA**
 
+- **Data da avaliação:** 2026-11-27
+- **Commit avaliado:** `ad0f69d` (feat(F01): contas e autenticação)
+- **Ferramenta/modelo:** Claude Code — Claude Sonnet 5
+
 Avaliador independente (não participou da implementação desta feature). Metodologia: leitura do
 enunciado original (R01–R13 + seção "Quem usa"), leitura de `spec.md`/`plano.md`/`contrato.md`,
 leitura do código (`backend/src/auth/**`, `backend/src/db/**`), execução da suíte automatizada
