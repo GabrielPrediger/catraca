@@ -19,17 +19,17 @@
     "F01-auth": {
       "nome": "Contas e Autenticação",
       "status": "aprovada",
-      "relatorio": "features/F01-auth/relatorios/avaliacao-01.md"
+      "relatorio": "features/F01-auth/relatorios/avaliacao-02.md"
     },
     "F02-eventos": {
       "nome": "Eventos e Gestão",
       "status": "aprovada",
-      "relatorio": "features/F02-eventos/relatorios/avaliacao-01.md"
+      "relatorio": "features/F02-eventos/relatorios/avaliacao-02.md"
     },
     "F03-compra-e-vagas": {
       "nome": "Compra e Vagas (motor)",
       "status": "aprovada com ressalvas (documentadas, nenhuma bloqueante)",
-      "relatorio": "features/F03-compra-e-vagas/relatorios/avaliacao-01.md"
+      "relatorio": "features/F03-compra-e-vagas/relatorios/avaliacao-02.md"
     },
     "F04-vitrine": {
       "nome": "Vitrine e Meus Ingressos",
@@ -49,7 +49,7 @@
     "F07-cancelamento": {
       "nome": "Cancelamento de Evento",
       "status": "aprovada",
-      "relatorio": "features/F07-cancelamento/relatorios/avaliacao-01.md"
+      "relatorio": "features/F07-cancelamento/relatorios/avaliacao-02.md"
     }
   },
   "harness": {
