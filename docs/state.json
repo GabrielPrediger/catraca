@@ -1,6 +1,6 @@
 {
   "projeto": "Catraca",
-  "atualizadoEm": "2026-11-27",
+  "atualizadoEm": "2026-12-11",
   "metodologia": "Spec-Driven Development — ver docs/PRD.md",
   "waves": [
     { "numero": 1, "features": ["F01"], "paralela": false, "status": "implementada e avaliada" },
@@ -12,7 +12,12 @@
       "features": ["F04", "F05", "F06"],
       "paralela": true,
       "status": "implementada e avaliada; integração via 3 PRs no GitHub",
-      "nota": "cada feature em branch própria (worktree), arquivos praticamente disjuntos — ver 'Arquivos tocados' em cada spec.md"
+      "nota": "cada feature em branch própria (worktree), arquivos praticamente disjuntos — ver 'Arquivos tocados' em cada spec.md",
+      "pullRequests": {
+        "F04": "https://github.com/GabrielPrediger/catraca/pull/4",
+        "F05": "https://github.com/GabrielPrediger/catraca/pull/5",
+        "F06": "https://github.com/GabrielPrediger/catraca/pull/6"
+      }
     }
   ],
   "features": {

@@ -80,9 +80,9 @@ Requests reais no GitHub:
 
 | Feature | Branch | Pull Request |
 |---|---|---|
-| F04 — Vitrine e Meus Ingressos | `feature/f04-vitrine` | `<PREENCHER_LINK_PR_F04>` |
-| F05 — API de Parceiros | `feature/f05-api-parceiros` | `<PREENCHER_LINK_PR_F05>` |
-| F06 — Check-in e Painel | `feature/f06-checkin-painel` | `<PREENCHER_LINK_PR_F06>` |
+| F04 — Vitrine e Meus Ingressos | `feature/f04-vitrine-v2` | https://github.com/GabrielPrediger/catraca/pull/4 |
+| F05 — API de Parceiros | `feature/f05-api-parceiros-v2` | https://github.com/GabrielPrediger/catraca/pull/5 |
+| F06 — Check-in e Painel | `feature/f06-checkin-painel-v2` | https://github.com/GabrielPrediger/catraca/pull/6 |
 
 (O histórico de commits das três branches tem timestamps sobrepostos entre si, verificável via
 `git log --all --graph`, como evidência de implementação em paralelo — não sequencial disfarçada.)
